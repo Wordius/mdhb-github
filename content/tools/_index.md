@@ -12,6 +12,7 @@ In time, these lists may be extended. For instance, ‘editors’ is used as a c
 
 - [Editors](/markdown-editors/)
 - [Static site generators](/static-site-generators/)
+- [Wikis](/wikis/)
 - [Word processors](/word-processors/)
 
 Check out the lists to find out more.

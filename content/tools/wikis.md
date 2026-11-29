@@ -6,13 +6,13 @@ path = "wikis"
 weight = 400
 +++
 
-The number of wikis available is enormous. We find and link those that you should consider. 
+The number of wikis available is enormous. We find and link to those that you should consider. 
 
-Wikis can be used as knowledge bases, documentation for an app or project, or for an internal site.
+Wikis can be used as knowledge bases, documentation for an app or project, or for an internal documentation site.
 
-Those below have been covered on this site, so it is an opinionated list rather than comprehensive.
+Where linked below they take you first to this site if they have been covered. Otherwise, external links, designated by a `↗` symbol, take you to the official site. It is an opinionated list rather than comprehensive.
 
-Where linked below they take you first to this site if they have been covered. Otherwise, external links, designated by a `↗` symbol, take you to the official site.
+
 
 | App name                                   | Platform              | Licence                                                                                                     | Markdown support |
 | ------------------------------------------ | --------------------- | ----------------------------------------------------------------------------------------------------------- | ---------------- |
