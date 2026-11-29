@@ -10,7 +10,8 @@ Below is a list of the types tools you can expect to find for markdown.
 
 In time, these lists may be extended. For instance, ‘editors’ is used as a catchall phrase to describe note-taking apps, markdown editors, outliners, book editors and presentations. Similarly, ‘static site generators’ includes static sites, CMS-based sites and documentation hubs. 
 
-- [Editors](/markdown-editors)
-- [Static site generators](/static-site-generators)
+- [Editors](/markdown-editors/)
+- [Static site generators](/static-site-generators/)
+- [Word processors](/word-processors/)
 
 Check out the lists to find out more.
