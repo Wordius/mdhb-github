@@ -1,18 +1,20 @@
 +++
 title = "Wikis"
 description = "The table below lists the best wikis with some form of markdown support"
-updated = 2026-11-29
+updated = 2026-11-30
 path = "wikis"
 weight = 400
 +++
 
 The number of wikis available is enormous. We find and link to those that you should consider. 
 
-Wikis can be used as knowledge bases, documentation for an app or project, or for an internal documentation site.
+Wikis can be used as knowledge bases, to create documents for an app or project, or for an internal documentation site.
 
-Where linked below they take you first to this site if they have been covered. Otherwise, external links, designated by a `↗` symbol, take you to the official site. It is an opinionated list rather than comprehensive.
+Those below have been covered on this site, so it is an opinionated list rather than comprehensive.
 
+Where linked below they take you first to this site if they have been covered. Otherwise, external links, designated by a `↗` symbol, take you to the official site.
 
+[Email](mailto:info@md-handbook.com?subject=Markdown) if you would like to correct any errors or have an app you would like me to consider.
 
 | App name                                   | Platform              | Licence                                                                                                     | Markdown support |
 | ------------------------------------------ | --------------------- | ----------------------------------------------------------------------------------------------------------- | ---------------- |

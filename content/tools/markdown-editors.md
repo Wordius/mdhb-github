@@ -1,18 +1,20 @@
 +++
 title = "The best markdown editors"
 description = "The table below provides a list of the best markdown editors available for desktop, mobile and online. The list is not exhaustive – it will change in time…"
-updated = 2026-11-13
+updated = 2026-11-30
 path = "markdown-editors"
 weight = 100
 +++
 
 No surprise, this list leans heavily towards macOS/iOS because I am a Mac user. Among the apps are some that work on other platforms, such as Linux or Windows.
 
-My fallback markdown editor remains Obsidian. The app is served up as a no-bones-about-it notes app and you learn how to extend it from there: as a journal, to manage tasks and to write. Unlike Notion, for example, which loads all bells whistling and you are forced to pare it back to see what’s below the surface. In my opinion, Notion’s approach simply leads to confusion.
+My fallback markdown editor remains Obsidian. The app is served up as a no-bones-about-it notes app and you learn how to extend it from there: as a journal, to manage tasks, and to write. Unlike Notion, for example, which loads all bells whistling and you are forced to pare it back to see what’s below the surface. In my opinion, Notion’s approach simply leads to confusion.
 
 As an aside, I am trying out Plainva and ZenNotes, open-source alternatives to Obsidian, plus Pellet, Cognito and Nota. I will update you on how those go in a future review.
 
 This is an opinionated list of markdown editors, aimed mostly at writers, with the occasional code editor thrown in.
+
+[Email](mailto:info@md-handbook.com?subject=Markdown) if you would like to correct any errors or have an app you would like me to consider.
 
 | **Editor**                                                                          | **Platform**                        | **Cost[^1]**    | **Updated[^2]** | **Tables** | **Publish[^3]** |
 | :---------------------------------------------------------------------------------- | :---------------------------------- | :-------------- | :-------------: | :--------: | :-------------: |
@@ -49,7 +51,8 @@ This is an opinionated list of markdown editors, aimed mostly at writers, with t
 | [Noteplan](https://noteplan.co/)                                                    | macOS                               | £££             |        ↑        |     ☒      |        ☒        |
 | [Notion](https://notion.so)                                                         | macOS, iOS, Windows, Android        | Free, £££       |        ↑        |     ☑      |        ☒        |
 | [nvAlt](https://brettterpstra.com/projects/nvalt/)                                  | macOS                               | Free            |      2026       |     ☒      |        ☒        |
-| [Obsidian](http://obsidian.md)                                                      | macOS, iOS, Windows, Android        | Free, ££ (sync) |        ↑        |     ☑      |        ☑        |
+| [Obsidian](https://obsidian.md)                                                     | macOS, iOS, Windows, Android        | Free, ££ (sync) |        ↑        |     ☑      |        ☑        |
+| [Oryx](https://github.com/wmahfoudh/oryx)                                           | macOS, Linux, Windows               | Free            |        ↑        |     ☑      |        ☒        |
 | [Octarine](http://octarine.app) (beta)                                              | macOS, Linux, Windows               | Free, ££        |        ↑        |     ☑      |        ☒        |
 | [Pellet](https://getpellet.app/) (beta)                                             | macOS, Linux, Windows, iOS, Android | £               |        ↑        |     ☑      |        ☒        |
 | [Plainva](https://plainva.com) (beta)                                               | macOS, Linux, Windows, Android      | Free            |        ↑        |     ☑      |        ☒        |
@@ -59,15 +62,15 @@ This is an opinionated list of markdown editors, aimed mostly at writers, with t
 | [Tangent](https://www.tangentnotes.com)                                             | macOS, Linux, Windows               | Free            |        ↑        |     ☑      |        ☒        |
 | [Tolaria](https://tolaria.md)                                                       | macOS                               | Free            |        ↑        |     ☑      |        ☒        |
 | [uFocus](https://desairem.com/wordpress/ufocus/)                                    | macOS                               | Free            |        ↑        |     ☑      |        ☒        |
-| [Visual Studio Code](https://code.visualstudio.com)                                 | macOS, Linux, Windows               | Free            |        ↑        |     ☒      |        ☑        |
-| [VSCodium](https://vscodium.com)[^4]                                                | macOS, Linux, Windows               | Free            |        ↑        |     ☒      |        ☑        |
+| [Visual Studio Code](https://code.visualstudio.com)[^5]                             | macOS, Linux, Windows               | Free            |        ↑        |     ☒      |        ☑        |
+| [VSCodium](https://vscodium.com)[^4],[^5]                                           | macOS, Linux, Windows               | Free            |        ↑        |     ☒      |        ☑        |
 | [Writer](https://writer.computer/)                                                  | macOS                               | Free            |        ↑        |     ☑      |        ☑        |
 | [ZenNotes](https://zennotes.org)                                                    | macOS, Linux, Windows               | Free            |        ↑        |     ☑      |        ☒        |
+| [Zed](https://zed.dev/)[^5]                                                         | macOS, Linux, Windows               | Free, £££       |        ↑        |     ☑      |        ☑        |
 | [Zettlr](https://www.zettlr.com)                                                    | macOS, Linux, Windows               | Free            |        ↑        |     ☑      |        ☑        |
-
-[Email](mailto:info@md-handbook.com?subject=Markdown) me if you would like to correct any errors/mistakes or have an app you would like me to consider.
 
 [^1]: Free option where available, with an estimate of expense only: lifetime pricing is considered cheap (£) to mid-tier (££); subscription models are considered expensive (£££)
 [^2]: &uarr; means current or ongoing
 [^3]: Publish to blogging software or WordPress
 [^4]: VS Code without the telemetry
+[^5]: Code editor
