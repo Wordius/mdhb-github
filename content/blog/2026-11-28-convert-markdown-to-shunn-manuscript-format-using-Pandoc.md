@@ -3,7 +3,7 @@ title = "Convert markdown to Shun manuscript format using Pandoc"
 description = "News from the world of markdown"
 date = 2026-11-28
 [taxonomies]
-tags = ["News", "markdown", "markdown editors", "writing", "free", "Windows", "Notepad", "Pandoc", "Shun"]
+tags = ["News", "markdown", "markdown editors", "writing", "free", "Windows", "Notepad", "Pandoc", "Shunn"]
 +++
 
 [Robert Kingett](https://sightlessscribbles.com/posts/shun/) on how the latest Windows 11 update breaks his workflow:
