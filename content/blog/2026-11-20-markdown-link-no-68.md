@@ -2,6 +2,7 @@
 title = "The Markdown Link no. 68"
 description = "Links to the best markdown editors, static site generators, CMS’s, and markdown viewers"
 date = 2026-11-20
+[taxonomies]
 tags = ["markdown", "markdown editors", "writing", "open source", "free", "Obsidian", "Lede", "Marked", "Lydie"]
 +++
 

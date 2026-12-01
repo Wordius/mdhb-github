@@ -3,6 +3,7 @@ title = "The Markdown Link no. 70"
 description = "Links to the best markdown editors, static site generators, CMSes, and markdown viewers"
 date = 2026-11-25
 draft = false
+[taxonomies]
 tags = ["markdown", "markdown editors", "writing", "open source", "free", "books", "CMS", "Noteriv", "Glifa", "DaraCMS"]
 +++
 
