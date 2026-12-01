@@ -1,5 +1,5 @@
 +++
-title = "Convert markdown to Shun manuscript format using Pandoc"
+title = "Convert markdown to Shunn manuscript format using Pandoc"
 description = "News from the world of markdown"
 date = 2026-11-28
 [taxonomies]
