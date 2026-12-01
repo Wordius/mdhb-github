@@ -6,7 +6,7 @@ path = "book-editors"
 weight = 50
 +++
 
-Most markdown editors can be transformed into book editors. It’s only a case of being organised with your files and folders.
+Most markdown editors can be transformed into book editors. It’s simply a case of being organised with your files and folders.
 
 But the tools below have one goal in mind: your next book. Whether it’s your first or the last.
 
