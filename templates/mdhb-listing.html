@@ -26,14 +26,15 @@
 <!-- CONTENT OF SECTION _index.md -->
 
 <article>
-  <h1 class="page-title">{{ section.title | safe }}</h1>
+  <section class="content-header">
+    <h1 class="page-title">{{ section.title | safe }}</h1>
     {% if section.description %}
-      <h2 class="page-description">{{ section.description }}</h2>
+        <h2 class="page-description">{{ section.description }}</h2>
     {% endif %}
+  </section><!--/content-header-->
 
     {{ section.content | safe }}
-</article>
 
-<!--<hr class="rule">-->
+  </article>
 
 {% endblock content %}

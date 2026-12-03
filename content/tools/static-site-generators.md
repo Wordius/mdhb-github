@@ -1,8 +1,7 @@
 +++
 title = "Static site generators"
 description = "Below is a list of static site generators I have come across. There are many others out there"
-path = "static-site-generators"
-updated = 2026-11-30
+updated = 2026-12-02
 weight = 200
 +++
 
@@ -14,15 +13,15 @@ If you’re new to static site generators or have limited to no knowledge of the
 
 [Email](mailto:info@md-handbook.com?subject=Markdown) if you would like to correct any errors or have a static generator you would like me to consider.
 
-| **SSG**                                            | **Language**           | **Templates**     | **Docs**                                                                     |
-| -------------------------------------------------- | ---------------------- | ----------------- | ---------------------------------------------------------------------------- |
-| [Astro](https://astro.build)                       | Javascript, Typescript | Svelte, React…    | [Astro docs](https://docs.astro.build/en/getting-started/)                   |
-| [Bludit](https://www.bludit.com)                   | PHP                    | JSON              | [Bludit docs](https://docs.bludit.com/en/)                                   |
-| [Eleventy]([https://11ty.dev/](https://11ty.dev/)) | Javascript             | Liquid, Nunjucks… | [Eleventy docs](https://www.11ty.dev/docs/)                                  |
-| [Grav](https://getgrav.org)                        | PHP                    | Twig              | [Grav docs](https://learn.getgrav.org/17)                                    |
-| [Hexo](https://hexo.io/)                           | Go                     | Liquid            | [Hexo docs](https://hexo.io/docs/)                                           |
-| [Hugo](https://hugocodex.org)                      | Go                     | Go                | [Hugo docs](https://gohugo.io/documentation/)                                |
-| [Jekyll](https://jekyllrb.com)                     | Ruby                   | Liquid            | [Jekyll docs](https://jekyllrb.com/docs/)                                    |
-| [Kirby](https://getkirby.com)                      | PHP                    | PHP               | [Kirby docs](https://getkirby.com/docs/guide/quickstart)                     |
-| [Pelican](http://blog.getpelican.com/)             | Python                 | Jinja2            | [Pelican docs](https://docs.getpelican.com/en/latest/)                       |
-| [Zola](https://getzola.org)                        | Rust                   | Tera              | [Zola docs](https://www.getzola.org/documentation/getting-started/overview/) |
+| **SSG**                                | **Language**           | **Templates**     | **Docs**                                                                     |
+| -------------------------------------- | ---------------------- | ----------------- | ---------------------------------------------------------------------------- |
+| [Astro](https://astro.build)           | Javascript, Typescript | Svelte, React…    | [Astro docs](https://docs.astro.build/en/getting-started/)                   |
+| [Bludit](https://www.bludit.com)       | PHP                    | JSON              | [Bludit docs](https://docs.bludit.com/en/)                                   |
+| [Eleventy](https://11ty.dev/)          | Javascript             | Liquid, Nunjucks… | [Eleventy docs](https://www.11ty.dev/docs/)                                  |
+| [Grav](https://getgrav.org)            | PHP                    | Twig              | [Grav docs](https://learn.getgrav.org/17)                                    |
+| [Hexo](https://hexo.io/)               | Go                     | Liquid            | [Hexo docs](https://hexo.io/docs/)                                           |
+| [Hugo](https://hugocodex.org)          | Go                     | Go                | [Hugo docs](https://gohugo.io/documentation/)                                |
+| [Jekyll](https://jekyllrb.com)         | Ruby                   | Liquid            | [Jekyll docs](https://jekyllrb.com/docs/)                                    |
+| [Kirby](https://getkirby.com)          | PHP                    | PHP               | [Kirby docs](https://getkirby.com/docs/guide/quickstart)                     |
+| [Pelican](http://blog.getpelican.com/) | Python                 | Jinja2            | [Pelican docs](https://docs.getpelican.com/en/latest/)                       |
+| [Zola](https://getzola.org)            | Rust                   | Tera              | [Zola docs](https://www.getzola.org/documentation/getting-started/overview/) |

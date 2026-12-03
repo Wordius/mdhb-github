@@ -1,31 +1,81 @@
+header {
+    display: block;
+    margin: 0 auto;
+}
+.masthead {
+    max-width: 1200px;
+    margin: 0 auto;
+}
 .wrapper { 
 	display: flex;
 	flex-direction: column;
-    max-width: var(--line-length);
+    max-width: 1200px;
 	margin: 0 auto;
 	height: 100%;
 }
-header {
-    display: block;
-}
-.masthead {
+    .container {
+        display: flex;
+        max-width: 1200px;
+        flex-direction: row;
+    }
+    main { 
+        order: 1;
+        max-width: var(--line-length);
+        padding-right: 6rem;
+    }
+    aside {
+        order: 2;
+        width: 300px;
+    }
+
+    footer {
+        padding-top: 3rem;
+        /*border-top: 1px solid #ccc;*/
+        /*border-bottom: 1px solid #ccc;*/
+    }
+
+/* TABLET - 1250px */
+
+@media (max-width: 1250px) {
+.masthead, .wrapper {
+    margin: 0 auto;
     max-width: var(--line-length);
 }
-    main, footer { 
-        margin: 0 auto;
-    }
-    footer {
-        max-width: var(--line-length);
-        padding-top: 3rem;
-        border-top: 1px solid #ccc;
-        border-bottom: 1px solid #ccc;
-    }
+    .container {
+            flex-direction: column;
+        }
+        main {
+            padding-right: 0;
+            padding-bottom: 3rem;
+            border-bottom: none;
+        }
+        aside, footer {
+            width: 100%;
+            /*margin: 0 1rem;*/
+        }
+            article {
+                flex-wrap: wrap;
+                order: 1; 
+            }
+}    
 
 /* MOBILE - 768px */
 
 @media (max-width: 768px) {
+
+.masthead, .wrapper {
+    margin: 0 auto;
+    max-width: var(--line-length);
+}
+
+    .masthead {
+        padding-left: 1rem;
+        padding-top: 0.5rem;
+    }
         main {
+            order: 1;
 			margin: 0 1rem;
+            padding-right: 0;
             padding-bottom: 3rem;
             border-bottom: 1px solid #333;
         }
@@ -33,12 +83,12 @@ header {
                 flex-wrap: wrap;
                 order: 1; 
             }
-        footer, .message {
+        aside {
+            width: auto;
             margin: 0 1rem;
         }
-        .masthead {
-            padding-left: 1rem;
-            padding-top: 0.5rem;
+        footer {
+            margin: 0 1rem;
         }
         .hamburger {
             margin-left: 1rem;

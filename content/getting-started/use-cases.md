@@ -1,6 +1,7 @@
 +++
 title = "Use cases"
 description = "Markdown has many uses including creating websites, taking notes, producing presentations and writing books"
+path = "use-cases"
 weight = 200
 draft = false
 +++

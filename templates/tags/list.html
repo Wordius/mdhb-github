@@ -3,9 +3,12 @@
 {% block content %}
 
 <article>
-  <h1 class="page-title">Topics</h1>
-  <h2 class="page-description">The superscript following each topic shows the number of times it is covered by a post</h2>
+  <section class="content-header">
+      <h1 class="page-title">Topics</h1>
+      <h2 class="page-description">The superscript following each topic shows the number of times it is covered by a post</h2>
+  </section>
 
+  <section class="content">
   <ul class="terms-tags">
       {% for term in terms %}
       <li>
@@ -13,6 +16,7 @@
       </li>
       {% endfor %}
   </ul>
+  </section>
 </article>
 
 {% endblock %}

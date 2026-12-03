@@ -6,11 +6,13 @@
 
     <article>
     
-        {% if page.updated %}
-            <small class="page-date">Last updated: {{ page.updated | date(format="%d %B %Y") }}</small>
-        {% endif %}    
-        <h1 class="page-title">{{ page.title }}</h1>
-        <h2 class="page-description">{{ page.description }}</h2>
+        <section class="content-header">
+            {% if page.updated %}
+                <small class="page-date">Last updated: {{ page.updated | date(format="%d %B %Y") }}</small>
+            {% endif %}    
+            <h1 class="page-title">{{ page.title }}</h1>
+            <h2 class="page-description">{{ page.description }}</h2>
+        </section><!--/content-header-->
 
         {% include "partials/toc.html" %}
 

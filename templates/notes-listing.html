@@ -13,7 +13,6 @@
         <time class="postlist-date">{{ post.date | date(format="%d %B %Y") }}</time>
         <h2 class="postlist-title"><a href="{{ post.permalink }}">{{ post.title }}</a></h2>
         <p class="postlist-description">{{ post.description }}</p>
-        <!--<p class="postlist-description">{{ post.description }}</p>-->
       </section>
       {% endfor %}
       {% endif %}
