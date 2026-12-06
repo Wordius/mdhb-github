@@ -3,7 +3,7 @@ title = "Obsidian plugins: Shunn Export"
 description = "News from the world of markdown"
 date = 2026-12-05
 [taxonomies]
-tags = ["markdown", "markdown editors", "Obsidian", "plugins", "Shunn Exporter", "writers", "writing", "manuscript exporters"]
+tags = ["markdown", "markdown editors", "Obsidian", "plugins", "Shunn Exporter", "Shunn", "writers", "writing", "manuscript exporters"]
 +++
 
 ### The developer says…
