@@ -1,6 +1,6 @@
 +++
 title = "Review: Rocin, a book editor for the WordStar generation"
-description = "A free and open-source book editor that joins myriad other book editors, but gets a welcome in these parts"
+description = "A free, open-source markdown book and notes editor that works from the Terminal"
 date = 2026-12-06
 [taxonomies]
 tags = ["markdown", "markdown editors", "writers", "writing", "free", "open source", "books", "Rocin", "WordStar"]
