@@ -444,6 +444,9 @@ aside nav li {
 aside nav li:first-child {
   padding-top: 0;
 }
+aside nav li:last-child {
+    border-bottom: none;
+}
 aside nav li a {
   text-decoration: none;
   &:hover {
@@ -682,13 +685,17 @@ code {
 /* ADVERTISING */
 
 .message {
-  display: none;
+  /*display: none;*/
   padding-top: 1.5rem;
   padding-bottom: 1.5rem;
   margin-bottom: 1.5rem;
   /*border-top: 1px solid #ccc;*/
+  border-top: 1px solid #ccc;
   border-bottom: 1px solid #ccc;
 }
+/*img.sp-plainva {
+    background-image: url("/img/sp-plainva-180.png"),url("/img/sp-plainva-90.png");
+}*/
 img {
   color: yellowgreen;
 }

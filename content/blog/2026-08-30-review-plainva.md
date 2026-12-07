@@ -16,7 +16,7 @@ What Plainva doesn’t do is walk your dog; I’m sure there is an Obsidian plug
 
 Plainva, on the other hand, is free and open source. And despite mixing up four apps in one – editor, calendar, tasks and email – this editor remains blazingly quick. Even switching vaults is almost instant. 
 
-Developer Marco Karmmadt has produced a markdown editor that combines Notion with Obsidian, without the aid of plugins, and it’s fast, believe me, whether you have tens of thousands of notes or a handful.
+Developer Marco Kammradt has produced a markdown editor that combines Notion with Obsidian, without the aid of plugins, and it’s fast, believe me, whether you have tens of thousands of notes or a handful.
 
 And imagine the time you save on context-switching: notes, tasks, emails, calendar all in separate apps. With Plainva, you don’t have to do any of that. Notes, tasks, emails, calendar all live in the same app.
 
