@@ -6,6 +6,6 @@
 
 {% set image = resize_image(path=imgpath, width=684, op="fit_width") %}
 <figure>
-    <a href="{{ image.url }}"><img src="{{ image.url }}" class="responsive"/></a>
+    <a href="{{ image.url }}"><img src="{{ image.url }}" class="responsive" fetchpriority="high" /></a>
     {% if caption %}<figcaption>{{ caption }}</figcaption>{% endif %}
 </figure>

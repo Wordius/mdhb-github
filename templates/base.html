@@ -12,19 +12,24 @@
 
   <meta name="description" content="{{ config.description }}">
 
-  <meta name="fediverse:creator"content="@md_handbook@mastodon.social">
+    <!-- MASTODON -->
 
-  <link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+    <link rel="me" href="https://mastodon.social/@md_handbook">
+    <meta name="fediverse:creator" content="@md_handbook@mastodon.social">
 
-  <!-- PRELOAD CSS -->
-  <link rel="preload" href="/style.css" as="style" />
-  <link rel="stylesheet" href="/style.css">
+    <!-- MARKDOWN -->
 
-  {% block rss %}
+    <!--<link rel="alternate" type="text/markdown" href="{{ config.base_url }}{{ config.title }}">-->
+
+    <!-- PRELOAD CSS -->
+    <link rel="preload" href="/style.css" as="style" />
+    <link rel="stylesheet" href="/style.css">
+    
+    <link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+
+    {% block rss %}
     <link rel="alternate" type="application/atom+xml" title="RSS" href="{{ get_url(path="atom.xml", trailing_slash=false) }}">
-  {% endblock %}
-
-  <link rel="me" href="https://mastodon.social/@md_handbook">
+    {% endblock %}
 
   <script src="https://alceris.com/script.js" data-id="9c7431c37924dc7b" async defer></script>
 
