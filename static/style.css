@@ -223,14 +223,13 @@ nav {
   content: " &rarr;";
 }*/
 
-.submenu,
-.submenu-right {
+.submenu, .submenu-right {
   display: none;
   position: absolute;
   left: 0;
   right: 0;
   min-width: 200px;
-  background-color: var(--color-gray-20);
+  background-color: var(--color-gray-20); /* yellow RGB 20% */
   border: 1px solid #ccc;
   margin-left: 0;
   padding-right: 2rem;
@@ -682,7 +681,9 @@ code {
   }
 }
 
-/* ADVERTISING */
+/*******************************************
+ADVERTISING 
+********************************************/
 
 .message {
   /*display: none;*/

@@ -1,7 +1,7 @@
 +++
 title = "The best markdown editors"
 description = "The table below provides a list of the best markdown editors available for desktop, mobile and online. The list is not exhaustive – it will change in time…"
-updated = 2026-11-30
+updated = 2026-12-08
 path = "markdown-editors"
 weight = 100
 +++
@@ -42,6 +42,7 @@ This is an opinionated list of markdown editors, aimed mostly at writers, with t
 | [MarkEdit](https://github.com/MarkEdit-app/MarkEdit)                                | macOS                               | Free            |        ↑        |     ☑      |        ☒        |
 | [Markpad](https://markpad.sftwr.dev/)                                               | macOS, Linux, Windows               | Free            |        ↑        |     ☑      |        ☒        |
 | [MarkText](https://github.com/marktext/marktext)                                    | macOS, Linux, Windows               | Free            |      2022       |     ☑      |        ☒        |
+| [Metn](https://metn.app/)                                                           | macOS                               | Free            |        ↑        |     ☑      |        ☒        |
 | [Mindbox](https://github.com/mind-box/)                                             | macOS                               | Free            |        ↑        |     ☑      |        ☒        |
 | [Multimarkdown Composer](https://multimarkdown.com/composer/)                       | macOS                               | £               |      2017       |     ☒      |        ☒        |
 | [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor)               | macOS                               | Free            |        ↑        |     ☒      |        ☒        |
