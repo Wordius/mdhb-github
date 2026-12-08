@@ -3,7 +3,7 @@ title = "Sponsorships"
 description = "Welcome to our sponsorship’s page. This page is a work in progress. We are updating it as time allows"
 +++
 
-Sponsor [md-handbook.com](https://md-handbook.com) and put your app or service in front of up to 50,000 potential clients/buyers a month. They are Mac nerds, designers, markdown beginners and users, and keen on finding the perfect markdown editor. And *this* is the only way to reach them.
+Sponsor [md-handbook.com](https://md-handbook.com) and put your app or service in front of up to 50,000 potential clients/buyers a month. They are Mac enthusiasts, designers, markdown beginners and users, and keen on finding the perfect markdown editor. And *this* is the only way to reach them.
 
 Our visitors are interested and actively looking for their next markdown editor. Your advertisement appears on every page of this site, even the 404! So make it count.
 
@@ -18,6 +18,7 @@ Our visitors are interested and actively looking for their next markdown editor.
 - [Reddit](https://reddit.com/r/md-Markdown/) and [Piefed](https://piefed.social/c/markdown) (EU-based Reddit alternative)
 - HackerNews
 - Other social media: Mastodon, Bluesky
+- RSS feeds.
 
 ### Nature
 
@@ -36,6 +37,8 @@ A 90 x 90px, or 130 (wide) x 90px (high) `.png` image of your app or corporate l
 
 Occasionally, these figures are dwarfed when a post catches on. The most I have seen these figures rise to is 4210 unique daily visitors and around 50,000 unique monthly visitors.
 
+RSS feeds are another outlet for which we have no figures at this time.
+
 ### Price
 
 - Weekly (till 31 December 2026): £99
@@ -50,15 +53,16 @@ Prices change on 1 January 2027 to:
 
 All payments are made at the time of booking. We are currently looking at our options. This page will be updated when we decide.
 
+<!--
 - [PayPal](https://www.paypal.com/ncp/payment/H5HHW5J9LQVAY)
 	- Takes you to a PayPal invoice where you can determine the number of weeks, up to eight. Don’t forget to send your image(s) and words!
-- [Contact](mailto:info@md-handbook.com?subject=Sponsorships) us to find out more.
+-->
+- [Email](mailto:info@md-handbook.com?subject=Sponsorships) Jeff Porter to find out more.
 
 ### Availability
 
 #### 2026
 
-- 30 Nov-6 Dec – Sold
 - 7-13 Dec – Sold
 - 14-20 Dec – Sold
 - 21-27 Dec – Sold
