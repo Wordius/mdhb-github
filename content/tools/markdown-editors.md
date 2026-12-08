@@ -66,6 +66,7 @@ This is an opinionated list of markdown editors, aimed mostly at writers, with t
 | [Visual Studio Code](https://code.visualstudio.com)[^5]                             | macOS, Linux, Windows               | Free            |        ↑        |     ☒      |        ☑        |
 | [VSCodium](https://vscodium.com)[^4],[^5]                                           | macOS, Linux, Windows               | Free            |        ↑        |     ☒      |        ☑        |
 | [Writer](https://writer.computer/)                                                  | macOS                               | Free            |        ↑        |     ☑      |        ☑        |
+| [WriteRoom](https://www.hogbaysoftware.com/writeroom/)                              | macOS                               | £               |        ↑        |     ☑      |        ☒        |
 | [ZenNotes](https://zennotes.org)                                                    | macOS, Linux, Windows               | Free            |        ↑        |     ☑      |        ☒        |
 | [Zed](https://zed.dev/)[^5]                                                         | macOS, Linux, Windows               | Free, £££       |        ↑        |     ☑      |        ☑        |
 | [Zettlr](https://www.zettlr.com)                                                    | macOS, Linux, Windows               | Free            |        ↑        |     ☑      |        ☑        |

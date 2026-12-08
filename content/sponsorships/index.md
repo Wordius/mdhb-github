@@ -37,7 +37,7 @@ A 90 x 90px, or 130 (wide) x 90px (high) `.png` image of your app or corporate l
 
 Occasionally, these figures are dwarfed when a post catches on. The most I have seen these figures rise to is 4210 unique daily visitors and around 50,000 unique monthly visitors.
 
-RSS feeds are another outlet for which we have no figures at this time.
+RSS feeds are another outlet. There are no figures at this time.
 
 ### Price
 
