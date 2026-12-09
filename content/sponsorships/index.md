@@ -4,7 +4,7 @@ description = "Welcome to the sponsorship page, a work in progress. I will updat
 updated = 2026-12-09
 +++
 
-> In my [privacy](/privacy/) page I mention not being a legal eagle. Well, I’d like to add a second quiver to that bow: I’m not a salesman either. But I would like to make some money from this site, even if it is only enough to cover the costs, and a bit of my time. So, without further ado…
+*In the [privacy](/privacy/) statement I mention not being a legal eagle. Well, I’d like to add a second quiver to that bow: nor am I a salesman. But I would like to make some money from this site, even if it is only enough to cover the costs, and a mediocre amount of the time I spend working on it. So, without further ado…*
 
 Sponsor [md-handbook.com](https://md-handbook.com) and put your app or service in front of up to 50,000 potential clients/buyers a month. They are Mac enthusiasts, designers, markdown beginners and regular users, and keen on finding the perfect markdown editor. And *this* is the only way to reach them.
 
@@ -13,7 +13,7 @@ Visitors are interested and actively looking for their next markdown editor. You
 ### Avenues
 
 - Advertise: weekly or monthly (28 days, discounts apply. Please ask).
-- Simply sponsor me if you feel I am doing something you like and want to put your app or service in front of those people who matter.
+- Simply sponsor me if you feel I am doing something you like and want to put your app or service in front of those people who matter, your users.
 
 ### Channels
 
@@ -28,10 +28,6 @@ Your advert appears exclusively on all pages on The Markdown Handbook for a week
 
 At the end of the week, I post thanking and linking to the advertiser.
 
-### Requirements
-
-A 90 x 90px, or 130 (wide) x 90px (high) `.png` image of your app or corporate logo; provide a second high DPI image if you like, plus a link and up to 15 words to describe your app or corporate mission.
-
 ### Our audience
 
 - Typical unique weekly visitors: 2000+.
@@ -41,15 +37,19 @@ Occasionally, these figures are dwarfed when a post catches on. The most I have 
 
 RSS feeds are another outlet for which I have no figures at this time.
 
+### Requirements
+
+A 90 x 90px, or 130 (wide) x 90px (high) `.png` image of your app or corporate logo; provide a second high DPI image if you like, plus a link and up to 15 words to describe your app or corporate mission.
+
 ### Price
 
 - Weekly (till 31 December 2026): £99
-- Monthly (till 31 December 2026): £356.40 (10% discount applied)
+- Monthly (28 days, till 31 December 2026): £356.40 (10% discount applied)
 
 Prices change on 1 January 2027 to:
 
 - Weekly: £149
-- Monthly: £536.40 (10% discount applied).
+- Monthly (28 days): £536.40 (10% discount applied).
 
 ### Payment
 
@@ -61,9 +61,9 @@ For now, [email](mailto:info@md-handbook.com?subject=Sponsorships) Jeff Porter t
 
 #### 2026
 
-- 7-13 Dec – Sold
-- 14-20 Dec – Sold
-- 21-27 Dec – Sold
+- 7-13 Dec – Sold <!-- plainva -->
+- 14-20 Dec – Sold <!-- foldnotes -->
+- 21-27 Dec – Sold <!-- foldnotes -->
 - 28-3 Jan 2027 – [available](mailto:info@md-handbook.com?subject=Sponsorship)
 
 #### 2027
