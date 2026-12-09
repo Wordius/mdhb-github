@@ -1,16 +1,19 @@
 +++
 title = "Sponsorships"
-description = "Welcome to our sponsorship’s page. This page is a work in progress. We are updating it as time allows"
+description = "Welcome to the sponsorship page, a work in progress. I will update it as time allows"
+updated = 2026-12-09
 +++
 
-Sponsor [md-handbook.com](https://md-handbook.com) and put your app or service in front of up to 50,000 potential clients/buyers a month. They are Mac enthusiasts, designers, markdown beginners and users, and keen on finding the perfect markdown editor. And *this* is the only way to reach them.
+> In my [privacy](/privacy/) page I mention not being a legal eagle. Well, I’d like to add a second quiver to that bow: I’m not a salesman either. But I would like to make some money from this site, even if it is only enough to cover the costs, and a bit of my time. So, without further ado…
 
-Our visitors are interested and actively looking for their next markdown editor. Your advertisement appears on every page of this site, even the 404! So make it count.
+Sponsor [md-handbook.com](https://md-handbook.com) and put your app or service in front of up to 50,000 potential clients/buyers a month. They are Mac enthusiasts, designers, markdown beginners and regular users, and keen on finding the perfect markdown editor. And *this* is the only way to reach them.
+
+Visitors are interested and actively looking for their next markdown editor. Your advertisement appears on every page of this site, even the 404, and it is exclusive for the week you buy. So make it count.
 
 ### Avenues
 
-- Advertise: weekly or monthly (28 days, discounts apply. Please ask)
-- Simply sponsor us if you feel we are doing something you like and want to put your app or service in front of those people who matter.
+- Advertise: weekly or monthly (28 days, discounts apply. Please ask).
+- Simply sponsor me if you feel I am doing something you like and want to put your app or service in front of those people who matter.
 
 ### Channels
 
@@ -18,7 +21,6 @@ Our visitors are interested and actively looking for their next markdown editor.
 - [Reddit](https://reddit.com/r/md-Markdown/) and [Piefed](https://piefed.social/c/markdown) (EU-based Reddit alternative)
 - HackerNews
 - Other social media: Mastodon, Bluesky
-- RSS feeds.
 
 ### Nature
 
@@ -28,7 +30,7 @@ At the end of the week, I post thanking and linking to the advertiser.
 
 ### Requirements
 
-A 90 x 90px, or 130 (wide) x 90px (high) `.png` image of your app or corporate logo plus 15 words to describe your app or corporate mission.
+A 90 x 90px, or 130 (wide) x 90px (high) `.png` image of your app or corporate logo; provide a second high DPI image if you like, plus a link and up to 15 words to describe your app or corporate mission.
 
 ### Our audience
 
@@ -37,7 +39,7 @@ A 90 x 90px, or 130 (wide) x 90px (high) `.png` image of your app or corporate l
 
 Occasionally, these figures are dwarfed when a post catches on. The most I have seen these figures rise to is 4210 unique daily visitors and around 50,000 unique monthly visitors.
 
-RSS feeds are another outlet. There are no figures at this time.
+RSS feeds are another outlet for which I have no figures at this time.
 
 ### Price
 
@@ -47,17 +49,13 @@ RSS feeds are another outlet. There are no figures at this time.
 Prices change on 1 January 2027 to:
 
 - Weekly: £149
-- Monthly: £536.40 (10% discount applied)
+- Monthly: £536.40 (10% discount applied).
 
 ### Payment
 
-All payments are made at the time of booking. We are currently looking at our options. This page will be updated when we decide.
+All payments are made at the time of booking. I am looking at the options. This page will be updated when I decide.
 
-<!--
-- [PayPal](https://www.paypal.com/ncp/payment/H5HHW5J9LQVAY)
-	- Takes you to a PayPal invoice where you can determine the number of weeks, up to eight. Don’t forget to send your image(s) and words!
--->
-- [Email](mailto:info@md-handbook.com?subject=Sponsorships) Jeff Porter to find out more.
+For now, [email](mailto:info@md-handbook.com?subject=Sponsorships) Jeff Porter to find out more.
 
 ### Availability
 
