@@ -3,7 +3,7 @@ title = "The Markdown Link no. 77"
 description = "Links to the best markdown editors, static site generators, content management systems and markdown viewers"
 date = 2026-12-11
 [taxonomies]
-tags = ["markdown", "markdown editors", "writing", "writers", "open source", "free", "PKMs", "viewers", "Metn", "Twos", "OpenMono", "fonts"]
+tags = ["markdown", "markdown editors", "writing", "writers", "open source", "free", "PKMs", "Metn", "Twos", "OpenMono", "fonts"]
 +++
 
 {{ image(path="/img/metn.webp", caption="Metn is a free markdown editor with an interesting name. Metn is a noun that means text in Azerbaijani") }}
