@@ -9,7 +9,7 @@ The apps and services I use to put this site together.
 
 Despite all my searching, I have not found an editor that covers markdown and code, and satisfies me enough to dispense with Obsidian. I guess I’m too picky. 
 
-[Zed](https://zed.dev/) has recently taken over from [VSCodium](https://vscodium.com/) as my **code editor**, VSCodium wasn’t doing anything wrong, I simply don’t like using anything tainted by Microsoft. 
+[Zed](https://zed.dev/) has recently taken over from [VSCodium](https://vscodium.com/) as my **code editor**. VSCodium wasn’t doing anything wrong, I simply don’t like using anything tainted by Microsoft. 
 
 [Zola](https://getzola.org/) is my **static site generator**. I use Zola because it is so simple to use. Anything like Astro or Eleventy involves using JavaScript if I want to do anything complicated; I don’t do JavaScript and tend to keep things as simple as possible. In Zola, I don’t even use macros. I built my own theme by leaving the cupboard bare and adding my own CSS. That’s it: markdown, CSS and HTML. I like to stick with what I know. 
 
