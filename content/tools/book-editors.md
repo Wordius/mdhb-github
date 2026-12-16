@@ -12,6 +12,8 @@ But the tools below have one goal in mind: your next book whether it’s your fi
 
 [Email](mailto:info@md-handbook.com?subject=Markdown) if you would like to correct any errors or have an app you would like me to consider.
 
+### Book editors
+
 | App                                                             | Platform              | Price             | Target               | Updated | Export formats                        |
 | --------------------------------------------------------------- | --------------------- | ----------------- | -------------------- | :-----: | ------------------------------------- |
 | [Chronicle](/blog/markdown-link-no-54/)                         | macOS, Linux, Windows | Free              | Writers, researchers |    ↑    | PDF, EPUB, Shunn                      |
@@ -24,3 +26,18 @@ But the tools below have one goal in mind: your next book whether it’s your fi
 | [Scrivener](https://literatureandlatte.com)                     | macOS, Windows, iOS   | £55               | Writers              |    ↑    | PDF, DOCX, plain text                 |
 | [Verso Manuscript](https://versomanuscript.app/)                | macOS                 | Free (pre-launch) | Writers              |    ↑    | Word, EPUB, PDF, plain text, markdown |
 [^1]: Terminal based – are you okay with the command line?
+
+### Obsidian – the plugin route
+
+Obsidian users havc access to a community repository for user-developed plugins. The following plugins transform your vault into a place to write books. 
+
+| Plugin                                                       | Updated | Export formats                                                                     |
+| ------------------------------------------------------------ | ------- | ---------------------------------------------------------------------------------- |
+| [Binders](/blog/obsidian-plugins-binders/)                   | 2026    | Manuscript format (Word or PDF), EPUB, Apple Books, Kobo, PDF, a Scrivener project |
+| [Books](/blog/obsidian-plugins-books/)                       | 2026    | Word, Google Docs, LaTeX, HTML, other                                              |
+| [Folio](/blog/obsidian-plugins-folio/)                       | 2026    | PDF, Final draft                                                                   |
+| [GTD Book Writing](/blog/obsidian-plugins-gtd-book-writing/) | 2026    | Manuscript, EPUB                                                                   |
+| [Inkswell](/blog/obsidian-plugins-inkswell/)                 | 2026    | Markdown, HTML, Word, PDF, EPUB                                                    |
+| [Longform](/blog/obsidian-plugins-longform/)                 | 2024    | Doesn’t say                                                                        |
+| [StoryLine](/blog/obsidian-plugins-storyline/)               | 2026    | Word, PDF, HTML                                                                    |
+| [Word-smith](/blog/obsidian-plugins-word-smith/)             | 2026    | PDF, Word, markdown, HTML, print preview                                           |
