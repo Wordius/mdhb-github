@@ -64,7 +64,7 @@ For now, [email](mailto:info@md-handbook.com?subject=Sponsorships) Jeff Porter t
 - 7-13 Dec – Sold <!-- plainva -->
 - 14-20 Dec – Sold <!-- foldnotes -->
 - 21-27 Dec – Sold <!-- foldnotes -->
-- 28-3 Jan 2027 – [available](mailto:info@md-handbook.com?subject=Sponsorship)
+- 28-3 Jan 2027 – Sold <!-- dualmac -->
 
 #### 2027
 

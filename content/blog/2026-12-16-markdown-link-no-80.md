@@ -3,7 +3,7 @@ title = "The Markdown Link no. 80"
 description = "Links to the best markdown editors, static site generators, content management systems and markdown viewers"
 date = 2026-12-16
 [taxonomies]
-tags = ["markdown", "markdown editors", "writing", "writers", "open source", "free", "books", "PKMs", "outliners", "Notemall", "Verso Manuscript", "Kosshi"]
+tags = ["markdown", "markdown editors", "writing", "writers", "open source", "free", "book editors", "books", "PKMs", "outliners", "Notemall", "Verso Manuscript", "Kosshi"]
 +++
 
 {{ image(path="/img/verso-manuscript.webp", caption="Verso Manuscript is a book editor that hints at the past while bringing your manuscript together in a thoroughly modern format") }}
