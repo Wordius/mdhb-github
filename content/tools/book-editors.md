@@ -1,6 +1,6 @@
 +++
-title = "Book editors"
-description = "The table below provides a list of markdown-based book editors"
+title = "Book editors & Obsidian plugins"
+description = "The table provides a list of markdown-based book editors; a second table lists Obsidian’s range of book-based plugins"
 updated = 2026-12-16
 path = "book-editors"
 weight = 50
