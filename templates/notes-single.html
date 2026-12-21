@@ -4,7 +4,9 @@
 <!--<hr>-->
 <article>
   <section class="content-header">
-    <small class="page-date">{{ page.date | date(format="%d %B %Y") }}</small>
+    <small class="page-date">
+        {{ page.date | date(format="%d %B %Y") }}
+    </small>
     <h1 class="post-title">{{ page.title }}</h1>
     {% if page.description %}
       <h2 class="page-description">{{ page.description }}</h2>
@@ -25,6 +27,8 @@
       {% endif %}
     </p>
     </section><!--/post-meta-->
+  
+    <!--{% include "partials/markdown-link.html" %}-->
     
   </section><!--/content-header-->
 

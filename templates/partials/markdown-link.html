@@ -1,0 +1,4 @@
+{% set md_path = page.relative_path | replace(from='content/', to='') %}
+<small class="small">
+    View page in <a href="{{ get_url(path='md/' ~ md_path) }}">markdown</a>
+</small>
