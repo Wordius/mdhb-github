@@ -1,0 +1,22 @@
+{# templates/partials/breadcrumbs.html #}
+{% block breadcrumb %}
+<div class="breadcrumb-container">
+    <a class="breadcrumb-path" href="{{ get_url(path="") }}">Home</a>
+
+    {# Compatible with page and section templates: prioritise section, fallback to page #}
+    {% set current = section | default(value=page) %}
+
+    {% for ancestor in current.ancestors %}
+        {# ancestors' first element is usually the index section, skip to avoid duplicating Home #}
+        {% if loop.first %}
+            {% continue %}
+        {% endif %}
+        <span class="breadcrumb-separator">/</span>
+        {% set parent = get_section(path=ancestor) %}
+        <a class="breadcrumb-path" href="{{ parent.permalink }}">{{ parent.title }}</a>
+    {% endfor %}
+
+    <span class="breadcrumb-separator">/</span>
+    <a class="breadcrumb-path active" href="{{ current.permalink }}">{{ current.title }}</a>
+</div><!-- /breadcrumb -->
+{% endblock breadcrumb %}

@@ -324,6 +324,19 @@ nav {
   }
 }
 
+/********************************************************** BREADCRUMBS 
+***********************************************************/
+
+.breadcrumb-container {
+    padding-bottom: 1.5rem;
+}
+.breadcrumb-path {
+    font-size: var(--pt-long-primer);
+}
+.breadcrumb-separator {
+    color: #ccc;
+}
+
 /* TOC */
 
 .toc {
