@@ -2,21 +2,54 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
+    <meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>{{ config.title }}</title>
+    <title>{{ config.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+    <meta name="description" content="{{ config.description }}">
 
-  <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
-
-  <meta name="description" content="{{ config.description }}">
-
+        <!-- Basic OG tags -->
+        <meta property="og:site_name" content="{{ config.extra.og_site_name | default(value=config.title) }}">
+        <meta property="og:type" content="{% if page %}article{% else %}website{% endif %}">
+        
+        {% if page %}
+          <meta property="og:title" content="{{ page.title }}">
+          <meta property="og:description" content="{{ page.description | default(value=config.description) }}">
+          <meta property="og:url" content="{{ page.permalink }}">
+          
+          {# Image priority: page.extra.og_image → first image in page assets → site default #}
+          {% set og_image = false %}
+          {% if page.extra.og_image %}
+            {% set og_image = page.extra.og_image %}
+          {% elif page.assets %}
+            {% for asset in page.assets %}
+              {% if asset is matching("[.](jpg|jpeg|png|webp)$") %}
+                {% set og_image = page.permalink ~ asset %}
+                {% break %}
+              {% endif %}
+            {% endfor %}
+          {% endif %}
+          
+          {% if og_image %}
+            <meta property="og:image" content="{{ og_image }}">
+          {% elif config.extra.og_image %}
+            <meta property="og:image" content="{{ config.base_url ~ config.extra.og_image }}">
+          {% endif %}
+        {% else %}
+          <meta property="og:title" content="{{ config.title }}">
+          <meta property="og:description" content="{{ config.description }}">
+          <meta property="og:url" content="{{ current_url | default(value=config.base_url) }}">
+              {% if config.extra.og_image %}
+            <meta property="og:image" content="{{ config.base_url ~ config.extra.og_image }}">
+          {% endif %}
+        {% endif %}  
+        
     <!-- MASTODON -->
 
     <link rel="me" href="https://mastodon.social/@md_handbook">
-    <meta name="fediverse:creator" content="@md_handbook@mastodon.social">
-
+    
     <!-- MARKDOWN -->
 
     <!--<link rel="alternate" type="text/markdown" href="{{ get_url(path="{{ config.title }}.md") }}> -->

@@ -2,6 +2,8 @@
 title = "The Markdown Link no. 83"
 description = "Today’s links are markdown editors CotEditor, Merlot and Mentis, plus there’s a collaborative wiki in Docmost, and Recipes, which does exactly what it says on the tin"
 date = 2026-12-23
+[extra]
+og_image = "/img/coteditor.webp"
 [taxonomies]
 tags = ["markdown", "markdown editors", "writing", "writers", "open source", "free", "PKMs", "CotEditor", "Recipes", "Merlot", "Docmost", "Mentis", "Valutorio"]
 +++

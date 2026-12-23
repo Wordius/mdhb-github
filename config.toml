@@ -1,8 +1,8 @@
+base_url = "https://md-handbook.com"
+
 title = "The Markdown Handbook"
 
-description = "The Markdown Handbook is your reference to everything markdown."
-
-base_url = "https://md-handbook.com"
+description = "The Markdown Handbook is your reference to everything markdown"
 
 author = "The Markdown Handbook"
 
@@ -61,3 +61,12 @@ extra_grammars = ["css", "html", "json"]
 
 [extra.term_descriptions]
 plugins = "A directory of Obsidian plugins, extensions for VS Code and add-ons for other apps. Most, but not all, are aimed at writers"
+
+# Default OG image (used when page has no image)
+og_image = "/img/cover.png"
+# Site name displayed in Mastodon preview cards
+og_site_name = "The Markdown Handbook"
+
+verification_links = [
+    "https://mastodon.social/@md_handbook",
+]
