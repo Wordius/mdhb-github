@@ -1,7 +1,7 @@
 +++
 title = "The best markdown editors"
 description = "The table below provides a list of the best markdown editors available for desktop, mobile and online. The list is not exhaustive – it will change in time…"
-updated = 2026-12-08
+updated = 2026-12-23
 path = "markdown-editors"
 weight = 100
 +++
@@ -31,6 +31,7 @@ This is an opinionated list of markdown editors, aimed mostly at writers, with t
 | [Divan](https://divan.lumaform.xyz/)                                                | macOS                               | Free            |        ↑        |     ☑      |        ☑        |
 | [Dumbnotes](https://dumbnote.app/)                                                  | macOS, Windows                      | Free            |      2024       |     ☒      |        ☒        |
 | [Edmund](https://edmund.md/)                                                        | macOS                               | Free            |        ↑        |     ☑      |        ☒        |
+| [FoldNotes](https://foldnotes.io/)                                                  | macOS, iOS                          | ££              |        ↑        |     ☑      |        ☒        |
 | [FSNotes](https://fsnot.es)                                                         | macOS, iOS                          | Free, £         |        ↑        |     ☒      |        ☒        |
 | [HelixNotes](https://helixnotes.com/)                                               | macOS, iOS, Linux, Windows          | Free            |        ↑        |     ☑      |        ☒        |
 | [iA Writer](https://ia.net/writer)                                                  | macOS, iOS, Windows                 | ££              |        ↑        |     ☑      |        ☒        |
@@ -53,8 +54,8 @@ This is an opinionated list of markdown editors, aimed mostly at writers, with t
 | [Notion](https://notion.so)                                                         | macOS, iOS, Windows, Android        | Free, £££       |        ↑        |     ☑      |        ☒        |
 | [nvAlt](https://brettterpstra.com/projects/nvalt/)                                  | macOS                               | Free            |      2026       |     ☒      |        ☒        |
 | [Obsidian](https://obsidian.md)                                                     | macOS, iOS, Windows, Android        | Free, ££ (sync) |        ↑        |     ☑      |        ☑        |
-| [Oryx](https://github.com/wmahfoudh/oryx)                                           | macOS, Linux, Windows               | Free            |        ↑        |     ☑      |        ☒        |
 | [Octarine](http://octarine.app) (beta)                                              | macOS, Linux, Windows               | Free, ££        |        ↑        |     ☑      |        ☒        |
+| [Oryx](https://github.com/wmahfoudh/oryx)                                           | macOS, Linux, Windows               | Free            |        ↑        |     ☑      |        ☒        |
 | [Pellet](https://getpellet.app/) (beta)                                             | macOS, Linux, Windows, iOS, Android | £               |        ↑        |     ☑      |        ☒        |
 | [Plainva](https://plainva.com) (beta)                                               | macOS, Linux, Windows, Android      | Free            |        ↑        |     ☑      |        ☒        |
 | [QOwnNotes](https://www.qownnotes.org)                                              | macOS, Linux, Windows               | Free            |        ↑        |     ☑      |        ☒        |
