@@ -10,7 +10,14 @@
     <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
     <meta name="description" content="{{ config.description }}">
 
-    <!-- Basic OG tags -->
+    <!-- MASTODON -->
+
+    <link rel="me" href="https://mastodon.social/@md_handbook">
+
+    <!--<meta name="fediverse:creator" content="@md_handbook@mastodon.social" />-->
+
+    <!-- MASTODON CARDS -->
+    
     <meta property="og:site_name" content="{{ config.extra.og_site_name | default(value=config.title) }}">
     <meta property="og:type" content="{% if page %}article{% else %}website{% endif %}">
         
@@ -36,28 +43,26 @@
             <meta property="og:image" content="{{ og_image }}">
         {% elif config.extra.og_image %}
             <meta property="og:image" content="{{ config.base_url ~ config.extra.og_image }}">
-          {% endif %}
+        {% endif %}
         {% else %}
             <meta property="og:title" content="{{ config.title }}">
             <meta property="og:description" content="{{ config.description }}">
             <meta property="og:url" content="{{ current_url | default(value=config.base_url) }}">
-              {% if config.extra.og_image %}
+            {% if config.extra.og_image %}
                 <meta property="og:image" content="{{ config.base_url ~ config.extra.og_image }}">
-                    {% endif %}
+            {% endif %}
         {% endif %}  
         
-    <!-- MASTODON -->
-
-    <link rel="me" href="https://mastodon.social/@md_handbook">
-    <meta name="fediverse:creator" content="@md_handbook@mastodon.social" />
-    
     <!-- MARKDOWN -->
 
-    <!--<link rel="alternate" type="text/markdown" href="{{ get_url(path="{{ config.title }}.md") }}> -->
+    <!--<link rel="alternate" type="text/markdown">-->
 
-    <!-- PRELOAD CSS -->
+    <!-- CSS -->
+    
     <link rel="preload" href="/style.css" as="style" />
     <link rel="stylesheet" href="/style.css">
+    
+    <!-- RSS -->
     
     <link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
 
