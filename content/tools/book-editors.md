@@ -1,7 +1,7 @@
 +++
 title = "Book editors & Obsidian plugins"
 description = "The table provides a list of markdown-based book editors; a second table lists Obsidian’s range of book-based plugins"
-updated = 2026-12-16
+updated = 2026-12-29
 path = "book-editors"
 weight = 50
 +++
@@ -14,17 +14,17 @@ But the tools below have one goal in mind: your next book whether it’s your fi
 
 ### Book editors
 
-| App                                                             | Platform              | Price             | Target               | Updated | Export formats                        |
-| --------------------------------------------------------------- | --------------------- | ----------------- | -------------------- | :-----: | ------------------------------------- |
-| [Chronicle](/blog/markdown-link-no-54/)                         | macOS, Linux, Windows | Free              | Writers, researchers |    ↑    | PDF, EPUB, Shunn                      |
-| [Finis](/blog/markdown-link-no-69/)                             | macOS                 | $34.90            | Writers              |    ↑    | PDF, DOCX, EPUB                       |
-| [Herbertapp](/blog/markdown-link-no-28/)                        | macOS                 | TBA               | Writers              |    ↑    | markdown, PDF, DOCX                   |
-| [Ishmael](https://ishmael.textualize.io/)                       | macOS, online         | $89.99            | Writers              |    ↑    | markdown, HTML, PDF, DOCX             |
-| [Liquid Workspace](/blog/markdown-link-no-60/)                  | macOS                 | $9.99             | Writers, researchers |    ↑    | PDF, DOCX, RTF                        |
-| [Mellel](https://www.mellel.com/mellel-for-mac/)                | macOS                 | $52.49            | Writers              |    ↑    | PDF, DOCX, HTML                       |
-| [Rocin](/blog/review-rocin-book-editor-wordstar-generation)[^1] | macOS, Linux          | Free              | Writers              |    ↑    | HTML (others PDF, DOCX…)              |
-| [Scrivener](https://literatureandlatte.com)                     | macOS, Windows, iOS   | £55               | Writers              |    ↑    | PDF, DOCX, plain text                 |
-| [Verso Manuscript](https://versomanuscript.app/)                | macOS                 | Free (pre-launch) | Writers              |    ↑    | Word, EPUB, PDF, plain text, markdown |
+| App                                                             | Platform              | Price                                             | Target               | Updated | Export formats                        |
+| --------------------------------------------------------------- | --------------------- | ------------------------------------------------- | -------------------- | :-----: | ------------------------------------- |
+| [Chronicle](/blog/markdown-link-no-54/)                         | macOS, Linux, Windows | Free                                              | Writers, researchers |    ↑    | PDF, EPUB, Shunn                      |
+| [Finis](/blog/markdown-link-no-69/)                             | macOS, iPhone, iPad   | Mac, iPad $49.90, iPhone $17.90, all three $59.90 | Writers              |    ↑    | PDF, DOCX, EPUB                       |
+| [Herbertapp](/blog/markdown-link-no-28/)                        | macOS                 | TBA                                               | Writers              |    ↑    | markdown, PDF, DOCX                   |
+| [Ishmael](https://ishmael.textualize.io/)                       | macOS, online         | $89.99                                            | Writers              |    ↑    | markdown, HTML, PDF, DOCX             |
+| [Liquid Workspace](/blog/markdown-link-no-60/)                  | macOS                 | $9.99                                             | Writers, researchers |    ↑    | PDF, DOCX, RTF                        |
+| [Mellel](https://www.mellel.com/mellel-for-mac/)                | macOS                 | $52.49                                            | Writers              |    ↑    | PDF, DOCX, HTML                       |
+| [Rocin](/blog/review-rocin-book-editor-wordstar-generation)[^1] | macOS, Linux          | Free                                              | Writers              |    ↑    | HTML (others PDF, DOCX…)              |
+| [Scrivener](https://literatureandlatte.com)                     | macOS, Windows, iOS   | £55                                               | Writers              |    ↑    | PDF, DOCX, plain text                 |
+| [Verso Manuscript](https://versomanuscript.app/)                | macOS                 | Free (pre-launch)                                 | Writers              |    ↑    | Word, EPUB, PDF, plain text, markdown |
 [^1]: Terminal based – are you okay with the command line?
 
 ### Obsidian – the plugin route
