@@ -1,7 +1,7 @@
 +++
 title = "The best markdown editors"
 description = "The table below provides a list of the best markdown editors available for desktop, mobile and online. The list is not exhaustive – it will change in time…"
-updated = 2026-12-23
+updated = 2027-01-01
 path = "markdown-editors"
 weight = 100
 +++
@@ -36,6 +36,7 @@ This is an opinionated list of markdown editors, aimed mostly at writers, with t
 | [HelixNotes](https://helixnotes.com/)                                               | macOS, iOS, Linux, Windows          | Free            |        ↑        |     ☑      |        ☒        |
 | [iA Writer](https://ia.net/writer)                                                  | macOS, iOS, Windows                 | ££              |        ↑        |     ☑      |        ☒        |
 | [Kraa](https://kraa.io/), browser based                                             | Online                              | Free            |        ↑        |     ☒      |        ☒        |
+| [Kiri](https://kiri.hellsoft.se/?ref=md-handbookcom)                                | macOS                               | Free            |        ↑        |     ☑      |        ☒        |
 | [Logseq](https://logseq.com)                                                        | macOS                               | Free, £         |        ↑        |     ☑      |        ☒        |
 | [MacDown 3000](https://macdown.app/)                                                | macOS                               | Free            |        ↑        |     ☑      |        ☒        |
 | [Marka](https://marka.webcms.lu)                                                    | macOS, Linux, Windows               | Free            |        ↑        |     ☑      |        ☒        |

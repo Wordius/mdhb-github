@@ -40,7 +40,7 @@ You can try Quill in the [browser](https://quillwp.com/app/) or download the app
 
 Available for macOS, Linux and Windows.
 
-### [CodeEdit](https://cudatext.github.io/?ref=md-handbookcom) (v0.3.6)
+### [CodeEdit](https://www.codeedit.app/?ref=md-handbookcom) (v0.3.6)
 
 A free, open-source code editor written for macOS. Develop any project using any language at speed. It remains in development and is not intended as a replacement for Xcode, rather to supplement it. 
 
