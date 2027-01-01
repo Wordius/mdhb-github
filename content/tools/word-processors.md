@@ -21,7 +21,7 @@ The tools’ column refers to the number of apps the suite is designed to replac
 | [LibreOffice](https://www.libreoffice.org/?ref=md-handbookcom)   | macOS, Linux, Windows               | Free                                              | 6     | ☑                |
 | [Macro](https://macro.com/?ref=md-handbookcom)                   | Online                              | From free ([details](https://macro.com/pricing))  | 27    | ☑                |
 | [Office EU](https://office.eu/?ref=md-handbookcom)               | Online                              | From free ([details](https://office.eu/consumer)) | 7     | ☒                |
-| [Quill]([[blog/markdown-link-no-86/)                              | macOS, Linux, Windows               | Free                                              | 1     | ☑                |
+| [Quill](/blog/markdown-link-no-86/)                              | macOS, Linux, Windows               | Free                                              | 1     | ☑                |
 | [Tiny Little Office](/blog/markdown-link-no-58/)                  | Online                              | Free                                              | 10    | ☑                |
 | [Verso](/blog/markdown-link-no-71/)                               | macOS                               | $14.99                                            | 1     | ☑                |
 [^1]: Most links take you directly to the app’s site. Some are internal links where an app has been covered on [md-handbook.com](https://md-handbook.com/).
