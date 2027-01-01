@@ -99,7 +99,10 @@ body {
     color: #f7d569; /* yellow */
   }
   .menu .dropdown a {
-    color: var(--color-gray-70);
+    color: #f7d569;
+  }
+  .menu .dropdown li a {
+      color: var(--accent-color);
   }
 }
 
@@ -229,8 +232,9 @@ nav {
   left: 0;
   right: 0;
   min-width: 200px;
-  background-color: var(--color-gray-20); /* yellow RGB 20% */
-  border: 1px solid #ccc;
+  background-color: rgb(247, 213, 105);
+  /*background-color: var(--color-gray-20); /* yellow RGB 20% */
+  border: 1px solid var(--accent-color);
   margin-left: 0;
   padding-right: 2rem;
   list-style: none;
@@ -467,7 +471,7 @@ aside nav li a {
   }
 }
 .social {
-  padding: 0 0 1.5rem 0;
+  padding: 1.5rem 0 1.5rem 0;
   border-bottom: 1px solid #ccc;
 }
 .social ul {
@@ -483,7 +487,6 @@ aside nav li a {
 .social ul li:last-child {
   padding-bottom: 0;
 }
-
 .social ul li span {
   position: relative;
   top: -.25rem;
@@ -703,7 +706,7 @@ ADVERTISING
   /*display: none;*/
   padding-top: 1.5rem;
   padding-bottom: 1.5rem;
-  margin-bottom: 1.5rem;
+  /*margin-bottom: 1.5rem;*/
   /*border-top: 1px solid #ccc;*/
   border-top: 1px solid #ccc;
   border-bottom: 1px solid #ccc;
@@ -760,13 +763,6 @@ footer ul li {
 }
 .limit {
   overflow: clip;
-}
-.social {
-  padding-top: 1.5rem;
-}
-ul.social li {
-	display: inline-block;
-	border-bottom: none;
 }
 .analytics {
 	padding-top: 1rem;
